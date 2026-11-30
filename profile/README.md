@@ -39,17 +39,20 @@ RVGPU consists of three repositories:
 
 - [unified-hmi](https://github.com/unified-hmi/unified-hmi): A distributed display framework that orchestrates application lifecycles and window layout across master and worker nodes, using RVGPU-based virtio-GPU proxies for GPU/Wayland tunneling. It provides a gRPC-first control plane with a unified `UHMIService` for orchestration, app-lifecycle, and window-management operations.
 
+## AGL and Yocto
+
+AGL's `meta-uhmi` layer provides Unified HMI v3.0. For AGL integration
+guidance, see the
+[AGL Unified HMI documentation](https://docs.automotivelinux.org/en/master/06_Component_Documentation/60_Unified_HMI/01_Unified_HMI/).
+For the Yocto recipes, see the
+[meta-uhmi README](https://gitlab.com/automotivegradelinux/AGL/meta-agl-devel/-/blob/master/meta-uhmi/README.md).
+
 ## How to use Unified HMI
 The usage instructions for each framework are documented in their respective README files.
 
 ### How to use Unified HMI with RVGPU
 
 Using [unified-hmi v3.0.0](https://github.com/unified-hmi/unified-hmi/tree/v3.0.0) with [remote-virtio-gpu v2.1.0](https://github.com/unified-hmi/remote-virtio-gpu/tree/v2.1.0), you can display the output of multiple rvgpu-proxy instances with a single rvgpu-renderer, and manage the lifecycle and layout of multiple applications across displays.
-
-### How to use Unified HMI on AGL
-
-The [AGL Unified HMI documentation](https://docs.automotivelinux.org/en/master/06_Component_Documentation/60_Unified_HMI/01_Unified_HMI/) describes how to use Unified HMI with the legacy DDFW on AGL.
-Support for `unified-hmi` v3.0.0 and RVGPU v2.1.0 on AGL is in progress.
 
 ### Legacy DDFW
 
